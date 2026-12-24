@@ -1,15 +1,15 @@
 import { useEffect } from 'react';
 import { Link, Outlet } from 'react-router';
-import { useTaskStore } from '../store/taskStore';
 import { useAuthStore } from '../store/authStore';
+import { useTaskStore } from '../store/taskStore';
 
 export function Layout() {
   const { status, loadTasks } = useTaskStore();
+  const { token, logout } = useAuthStore();
 
   useEffect(() => {
     loadTasks();
   }, [loadTasks]);
-  const { token, logout } = useAuthStore();
 
   return (
     <>
