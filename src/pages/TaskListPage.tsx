@@ -1,5 +1,7 @@
 import { Link } from 'react-router';
 import { ConfirmButton } from '../components/ConfirmButton';
+import { Message } from '../components/Message';
+import { PageHeading } from '../components/PageHeading';
 import { TaskCard } from '../components/TaskCard';
 import { useTaskStore } from '../store/taskStore';
 
@@ -9,9 +11,9 @@ export function TaskListPage() {
 
   return (
     <>
-      <h1>My Tasks</h1>
+      <PageHeading title="My Tasks" />
       <p>Note: changes are lost when you refresh the page.</p>
-      {tasks.length === 0 && <p>No tasks yet.</p>}
+      {tasks.length === 0 && <Message text="No tasks yet." />}
       {tasks.map((task) => (
         <div key={task.id}>
           <TaskCard task={task} />

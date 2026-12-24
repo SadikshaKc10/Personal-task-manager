@@ -1,10 +1,11 @@
-import { Link } from 'react-router';
+import { BackLink } from '../components/BackLink';
+import { PageHeading } from '../components/PageHeading';
 
 export function NotFoundPage() {
   return (
     <>
-      <h1>Page not found</h1>
-      <Link to="/">Go to my tasks</Link>
+      <PageHeading title="Page not found" />
+      <BackLink />
     </>
   );
 }
