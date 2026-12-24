@@ -1,0 +1,12 @@
+[
+  { "id": 1, "title": "Set up project", "priority": "High", "dueDate": "2026-12-23", "completed": true },
+  { "id": 2, "title": "Build task card", "priority": "High", "dueDate": "2026-12-24", "completed": false },
+  { "id": 3, "title": "Add routing", "priority": "Medium", "dueDate": "2026-12-25", "completed": false },
+  { "id": 4, "title": "Load JSON data", "priority": "High", "dueDate": "2026-12-27", "completed": false },
+  { "id": 5, "title": "Add task form", "priority": "Medium", "dueDate": "2026-12-29", "completed": false },
+  { "id": 6, "title": "Validate form", "priority": "Medium", "dueDate": "2026-12-30", "completed": false },
+  { "id": 7, "title": "Create login page", "priority": "High", "dueDate": "2026-12-31", "completed": false },
+  { "id": 8, "title": "Check mobile layout", "priority": "Low", "dueDate": "2027-01-01", "completed": false },
+  { "id": 9, "title": "Write tests", "priority": "Medium", "dueDate": "2027-01-02", "completed": false },
+  { "id": 10, "title": "Deploy website", "priority": "High", "dueDate": "2027-01-03", "completed": false }
+]
